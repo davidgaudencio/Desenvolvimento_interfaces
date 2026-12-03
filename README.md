@@ -1,6 +1,5 @@
 # Desenvolvimento_interfaces
 Atividades da disciplina Desenvolvimento de Interfaces
-# Desenvolvimento de Interfaces
 
 Repositório das atividades práticas da disciplina **Desenvolvimento de Interfaces**, do curso de Análise e Desenvolvimento de Sistemas do CEUB.
 
