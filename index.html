@@ -13,7 +13,7 @@
     .hero { background: #33164a; color: white; padding: clamp(2.5rem, 7vw, 5.5rem) 0; }
     .role { color: #e9c5fa; font-weight: 650; margin: 0 0 .45rem; }
     h1 { font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.04; margin: 0 0 1rem; }
-    .intro { max-width: 44ch; font-size: 1.15rem; margin: 0; }
+    .intro { max-width: 48ch; font-size: 1.15rem; margin: 0; }
     .hero a { color: white; display: inline-block; margin-top: 1.25rem; text-underline-offset: .25em; }
     main { padding-block: 2.5rem 3.5rem; }
     h2 { font-size: 2rem; margin: 0 0 .9rem; }
@@ -50,9 +50,9 @@
   <!-- HTML semântico identifica a apresentação, o conteúdo principal e o rodapé. -->
   <header class="hero">
     <div class="shell">
-      <p class="role">Portfólio de TI · Desenvolvimento e dados</p>
-      <h1>Alex Martins</h1>
-      <p class="intro">Estudante de ADS. Desenvolvo interfaces, analiso dados e automatizo tarefas.</p>
+      <p class="role">Portfólio de TI · Engenharia de Software e Dados</p>
+      <h1>David Hudson</h1>
+      <p class="intro">Estudante de Engenharia de Software. Desenvolvo interfaces web, modelo bancos de dados relacionais e construo aplicações estruturadas.</p>
       <a href="#projetos">Ver projetos</a>
     </div>
   </header>
@@ -60,55 +60,68 @@
     <section id="projetos" aria-labelledby="titulo-projetos">
       <h2 id="titulo-projetos">Projetos</h2>
       <!-- A busca e a categoria podem ser usadas juntas. -->
-      <div class="filters ">
-        <div class=""><label for="busca">Buscar projeto</label>
-<input id="busca" type="search" placeholder="Ex.: Python" ></div>
-        <div class=""><label for="categoria">Categoria</label>
-<select id="categoria" ><option value="">Todas</option><option>Web</option><option>Dados</option><option>Automação</option></select></div>
-        <div class=""><button id="limpar" type="button" >Limpar filtros</button></div>
+      <div class="filters">
+        <div>
+          <label for="busca">Buscar projeto</label>
+          <input id="busca" type="search" placeholder="Ex.: SQL, C, HTML">
+        </div>
+        <div>
+          <label for="categoria">Categoria</label>
+          <select id="categoria">
+            <option value="">Todas</option>
+            <option>Web</option>
+            <option>Banco de Dados</option>
+            <option>Programação</option>
+          </select>
+        </div>
+        <div>
+          <button id="limpar" type="button">Limpar filtros</button>
+        </div>
       </div>
       <p id="status" class="status" role="status">6 projetos encontrados</p>
       <div id="lista" class="grid">
+        <article class="project" data-categoria="Banco de Dados">
+          <p class="category">Banco de Dados</p>
+          <h3>Sistema de Biblioteca</h3>
+          <p>Modelagem conceitual (DER), normalização e consultas SQL para controle de acervos e empréstimos.</p>
+          <p class="stack">SQL · MySQL Workbench · brModelo</p>
+        </article>
+        <article class="project" data-categoria="Web">
+          <p class="category">Web</p>
+          <h3>Vitrine de Projetos</h3>
+          <p>Catálogo responsivo com busca dinâmica em tempo real e filtragem por categoria.</p>
+          <p class="stack">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="project" data-categoria="Programação">
+          <p class="category">Programação</p>
+          <h3>Algoritmos em C</h3>
+          <p>Estruturas de repetição, vetores e manipulação de dados desenvolvidos para lógica de programação.</p>
+          <p class="stack">C · Dev-C++</p>
+        </article>
+        <article class="project" data-categoria="Banco de Dados">
+          <p class="category">Banco de Dados</p>
+          <h3>Gestão de Exames Médicos</h3>
+          <p>Estruturação de tabelas relacionais, chaves estrangeiras e rotinas de inserção e atualização.</p>
+          <p class="stack">SQL · Modelagem Relacional</p>
+        </article>
         <article class="project" data-categoria="Web">
           <p class="category">Web</p>
           <h3>Calculadora de Média</h3>
-          <p>Validação de notas e cálculo de aprovação em um formulário responsivo.</p>
-          <p class="stack">HTML · Bootstrap · Vue</p>
-        </article>
-        <article class="project" data-categoria="Dados">
-          <p class="category">Dados</p>
-          <h3>Painel de evasão</h3>
-          <p>Visualização de indicadores acadêmicos por semestre e por curso.</p>
-          <p class="stack">Python · Pandas · Plotly</p>
-        </article>
-        <article class="project" data-categoria="Automação">
-          <p class="category">Automação</p>
-          <h3>Organizador de acervo</h3>
-          <p>Classificação de arquivos e geração de um inventário em CSV.</p>
-          <p class="stack">Python · CSV</p>
-        </article>
-        <article class="project" data-categoria="Web">
-          <p class="category">Web</p>
-          <h3>Vitrine de projetos</h3>
-          <p>Catálogo responsivo com busca e seleção por categoria.</p>
+          <p>Validação de notas e cálculo automático de aprovação em formulário acessível.</p>
           <p class="stack">HTML · CSS · JavaScript</p>
         </article>
-        <article class="project" data-categoria="Dados">
-          <p class="category">Dados</p>
-          <h3>Análise de atendimentos</h3>
-          <p>Tratamento de registros para identificar horários de maior demanda.</p>
-          <p class="stack">Python · Pandas</p>
-        </article>
-        <article class="project" data-categoria="Automação">
-          <p class="category">Automação</p>
-          <h3>Relatório semanal</h3>
-          <p>Consolidação de dados de planilhas em um resumo de acompanhamento.</p>
-          <p class="stack">Python · OpenPyXL</p>
+        <article class="project" data-categoria="Programação">
+          <p class="category">Programação</p>
+          <h3>Controle de Contratos e Processos</h3>
+          <p>Organização de requisitos funcionais e fluxo de dados para acompanhamento administrativo.</p>
+          <p class="stack">Engenharia de Requisitos · Git · GitHub</p>
         </article>
       </div>
     </section>
   </main>
-  <footer><div class="shell">Alex Martins · Portfólio demonstrativo</div></footer>
+  <footer>
+    <div class="shell">David Hudson · Brasília, DF · Portfólio de TI</div>
+  </footer>
   <script>
     // Ignora diferenças de acentuação e de maiúsculas na busca.
     function normalizar(texto) {
@@ -146,7 +159,6 @@
       atualizarProjetos()
     })
     atualizarProjetos()
-
   </script>
 </body>
 </html>
